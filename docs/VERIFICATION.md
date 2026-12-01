@@ -1,5 +1,18 @@
 # Verifiche della versione 0.1.0
 
+## Migrazione locale a Vuetify 4 del 1 dicembre 2026
+
+La demo e il collaudo usano Vuetify 4.1.12, la stessa versione di Smarteditor.
+Per incorporare l’editor, il progetto ospitante fornisce il plugin Vuetify 4
+(peer opzionale per chi importa soltanto il viewer).
+
+Con Node 22.14.0, `npm run check` ha superato 34 test, il typecheck e le build
+della libreria e della demo. Vite segnala chunk della demo sopra 500 kB.
+Con `npm run test:browser -- --workers=1` sono passate quattro prove Chromium,
+due desktop e due su Pixel 7 emulato, con il renderer GLB reale. Le prove
+coprono aggiunta e modifica di un punto, cattura camera, salvataggio locale,
+riapertura, anteprima e trascinamento senza creare annotazioni.
+
 ## Collaudo locale del 5 settembre 2026
 
 Eseguito su macOS con Node.js 22.14.0 e le dipendenze del lockfile presente.

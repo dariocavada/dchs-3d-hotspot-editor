@@ -1,7 +1,7 @@
 # Model Hotspot Editor
 
 Visualizzatore GLB e editor di punti di interesse per **Vue 3**, con interfaccia
-**Vuetify 3** e connettori opzionali **IndexedDB** e **Firebase**.
+**Vuetify 4** e connettori opzionali **IndexedDB** e **Firebase**.
 
 Versione iniziale 0.1.0. Il repository contiene sorgenti, una demo, un modello
 procedurale originale, test e configurazioni di build. Consulta
@@ -162,7 +162,7 @@ async function chooseModel(event: Event) {
 
 Passa le istanze già inizializzate dal tuo CMS. **Non chiamare una seconda volta
 `initializeApp()` o `createVuetify()` dentro il componente.**
-L’editor presuppone il plugin Vuetify 3 e il suo `v-app` già presenti nell’applicazione.
+L’editor presuppone il plugin Vuetify 4 e il suo `v-app` già presenti nell’applicazione.
 Usa un `:key="userId + ':' + sceneId"` sul wrapper quando cambi utente o documento,
 oppure gestisci esplicitamente reset/caricamento e le guardie per modifiche pendenti.
 

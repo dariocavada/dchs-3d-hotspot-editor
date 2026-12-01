@@ -105,7 +105,7 @@ export default defineComponent({
   <v-app>
     <header class="studio-header">
       <div class="studio-brand"><span class="studio-brand__mark" aria-hidden="true">◇</span><div><strong>Model Hotspot Editor</strong></div></div>
-      <div class="studio-header__right"><span class="studio-version">Vue 3 · Vuetify 3</span><span class="studio-pill">COMPONENT LAB</span></div>
+      <div class="studio-header__right"><span class="studio-version">Vue 3 · Vuetify 4</span><span class="studio-pill">COMPONENT LAB</span></div>
     </header>
     <v-main class="studio-main">
       <div class="studio-intro"><div><p class="studio-eyebrow">OGGETTI, DETTAGLI, STORIE.</p><h1>Dai una voce al tuo modello.</h1><p>Carica un oggetto 3D. Aggiungi i punti. Costruisci l’esperienza.</p></div>
