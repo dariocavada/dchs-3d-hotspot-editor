@@ -1,5 +1,11 @@
 # Verifiche della versione 0.1.0
 
+## Correzione 0.2.1 per il salvataggio CMS
+
+Gli eventi sulla superficie espongono posizione e normale con i soli numeri
+`x`, `y`, `z`. I metodi del renderer non entrano nella scena trasferita
+all’applicazione ospitante, anche quando questa usa `structuredClone`.
+
 ## Migrazione locale a Vuetify 4 del 1 dicembre 2026
 
 La demo e il collaudo usano Vuetify 4.1.12, la stessa versione di Smarteditor.

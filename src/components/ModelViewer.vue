@@ -11,6 +11,7 @@ export interface ModelElement extends HTMLElement {
   positionAndNormalFromPoint(x: number, y: number): SurfaceHit | null;
   updateHotspot(config: { name: string; position: string; normal: string }): void;
 }
+const coordinates = ({ x, y, z }: Vector3): Vector3 => ({ x, y, z });
 const positionText = (v: Vector3) => `${v.x}m ${v.y}m ${v.z}m`;
 const normalText = (v: Vector3) => `${v.x} ${v.y} ${v.z}`;
 export default defineComponent({
@@ -59,7 +60,7 @@ export default defineComponent({
       if (!tap.up(e) || !props.placing || props.disabled || !ready.value) return;
       // model-viewer expects viewport client coordinates; it subtracts its own rect.
       const hit = element.value?.positionAndNormalFromPoint(e.clientX, e.clientY);
-      if (hit) emit('surface-click', { position: { ...hit.position }, normal: { ...hit.normal } });
+      if (hit) emit('surface-click', { position: coordinates(hit.position), normal: coordinates(hit.normal) });
     }
     async function syncHotspots() {
       await nextTick(); const el = element.value;

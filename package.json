@@ -1,6 +1,6 @@
 {
   "name": "model-hotspot-editor",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Vue 3 GLB viewer, Vuetify 4 hotspot editor and optional Firebase persistence.",
   "type": "module",
   "license": "MIT",
