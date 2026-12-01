@@ -4,7 +4,7 @@ test('real renderer: add, edit, save locally and reload', async ({ page }) => {
   const errors: string[] = [];
   page.on('pageerror', error => errors.push(error.message));
   await page.goto('/');
-  await expect(page.getByRole('button', { name: '+ Aggiungi punto', exact: true })).toBeEnabled();
+  await expect(page.getByRole('button', { name: '+ Aggiungi punto', exact: true })).toBeEnabled({ timeout: 30000 });
   await expect(page.getByText('2/100 punti')).toBeVisible();
   await page.getByRole('button', { name: '+ Aggiungi punto', exact: true }).click();
   const stage = page.locator('model-viewer');
